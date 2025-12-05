@@ -1,0 +1,27 @@
+{
+  "name": "online-math-exam",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "dev:clean": "rimraf .next && next dev"
+  },
+  "dependencies": {
+    "@next/bundle-analyzer": "^16.0.6",
+    "@supabase/supabase-js": "^2.45.4",
+    "next": "16.0.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "baseline-browser-mapping": "^2.8.32",
+    "eslint": "^9",
+    "eslint-config-next": "16.0.3",
+    "rimraf": "^6.1.2",
+    "tailwindcss": "^4"
+  }
+}
